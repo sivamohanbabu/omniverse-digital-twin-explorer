@@ -1,0 +1,996 @@
+{
+  "1": {
+    "repos": [
+      {
+        "repo": "isaac-sim/IsaacLab",
+        "branch": "main",
+        "stars": 8797,
+        "language": "Python",
+        "description": "Unified framework for robot learning with multi-physics/renderer support",
+        "tree_files_sample": [
+          ".github/labeler.yml",
+          ".github/scripts/backport.py",
+          ".github/scripts/resolve_backport_conflicts.py",
+          ".github/scripts/windows_ci_caches.py",
+          ".github/stale.yml",
+          ".github/workflows/arm-ci.yml",
+          ".github/workflows/backport-release-3.0.yml",
+          ".github/workflows/build.yaml",
+          ".github/workflows/changelog-check.yml",
+          ".github/workflows/check-links.yml",
+          ".github/workflows/config.yaml",
+          ".github/workflows/docs.yaml",
+          ".github/workflows/kitless-docker.yml",
+          ".github/workflows/labeler.yml",
+          ".github/workflows/license-check.yaml"
+        ]
+      },
+      {
+        "repo": "newton-physics/newton",
+        "branch": "main",
+        "stars": 6052,
+        "language": "Python",
+        "description": "An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp, specifically targeting roboticists and simulation researchers.",
+        "tree_files_sample": [
+          ".agents/skills/example-testing/scripts/desktop.py",
+          ".coderabbit.yml",
+          ".github/ISSUE_TEMPLATE/1-bug-report.yml",
+          ".github/ISSUE_TEMPLATE/2-feature-request.yml",
+          ".github/ISSUE_TEMPLATE/3-documentation.yml",
+          ".github/ISSUE_TEMPLATE/config.yml",
+          ".github/codecov.yml",
+          ".github/workflows/automated_code_review.yml",
+          ".github/workflows/aws_gpu_benchmarks.yml",
+          ".github/workflows/aws_gpu_tests.yml",
+          ".github/workflows/changelog-preview.yml",
+          ".github/workflows/ci.yml",
+          ".github/workflows/docs-dev.yml",
+          ".github/workflows/docs-release.yml",
+          ".github/workflows/maintainer_approve.yml"
+        ]
+      },
+      {
+        "repo": "NVIDIA/Isaac-GR00T",
+        "branch": "main",
+        "stars": 8443,
+        "language": "Python",
+        "description": "NVIDIA Isaac GR00T N1.7 -  A Foundation Model for Generalist Robots.",
+        "tree_files_sample": [
+          ".github/ISSUE_TEMPLATE/bug_report.yml",
+          ".github/ISSUE_TEMPLATE/documentation.yml",
+          ".github/ISSUE_TEMPLATE/feature_request.yml",
+          ".github/workflows/main.yml",
+          ".pre-commit-config.yaml",
+          "examples/DROID/main_gr00t.py",
+          "examples/DROID/server_client.py",
+          "examples/DROID/utils.py",
+          "examples/SO100/so100_config.py",
+          "examples/SimplerEnv/convert_av1_to_h264.py",
+          "examples/mask-guided-background-suppression/so101_config.py",
+          "examples/mask-guided-background-suppression/test_extra_augmentation.py",
+          "examples/rebot-arm-dm/eval_rebot_arm_dm.py",
+          "examples/rebot-arm-dm/rebot_config.py",
+          "gr00t/__init__.py"
+        ]
+      },
+      {
+        "repo": "isaac-sim/IsaacSim",
+        "branch": "release/6.3",
+        "stars": 4584,
+        "language": "Python",
+        "description": "NVIDIA Isaac Sim\u2122 is an open-source application on NVIDIA Omniverse for developing, simulating, and testing AI-driven robots in realistic virtual environments.",
+        "tree_files_sample": [
+          ".claude/skills/data-collection-sim/scripts/minimal_sdg_pipeline.py",
+          ".claude/skills/data-collection-sim/scripts/production_capture_qa.py",
+          ".claude/skills/data-collection-sim/scripts/production_qa_config.yaml",
+          ".claude/skills/data-collection-sim/scripts/shelf_pose_grid_capture.py",
+          ".claude/skills/data-collection-sim/scripts/warehouse_sdg.py",
+          ".claude/skills/isaac-sim-headless-deployment/scripts/batch_simulation.py",
+          ".claude/skills/isaac-sim-installation/scripts/diagnose_logs.py",
+          ".claude/skills/isaac-sim-installation/scripts/install_binary.py",
+          ".claude/skills/isaac-sim-installation/scripts/install_container.py",
+          ".claude/skills/isaac-sim-installation/scripts/install_python.py",
+          ".claude/skills/isaac-sim-installation/scripts/preflight.py",
+          ".claude/skills/isaac-sim-installation/scripts/validate_install.py",
+          ".claude/skills/isaac-sim-remote/scripts/app_screenshot.py",
+          ".claude/skills/isaac-sim-remote/scripts/camera_control.py",
+          ".claude/skills/isaac-sim-remote/scripts/capture_annotator.py"
+        ]
+      }
+    ],
+    "media": [
+      {
+        "local_path": "assets/proj_1/real_1.jpg",
+        "alt": "Isaac Lab Multi-Physics Robot Learning",
+        "source_url": "https://raw.githubusercontent.com/isaac-sim/IsaacLab/main/docs/source/_static/isaaclab.jpg",
+        "source_repo": "isaac-sim/IsaacLab"
+      },
+      {
+        "local_path": "assets/proj_1/real_2.png",
+        "alt": "Isaac GR00T Humanoid Demo",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA/Isaac-GR00T/main/media/header_compress.png",
+        "source_repo": "NVIDIA/Isaac-GR00T"
+      },
+      {
+        "local_path": "assets/proj_1/real_3.jpg",
+        "alt": "Newton Physics Tendon Pulley Simulation",
+        "source_url": "https://raw.githubusercontent.com/newton-physics/newton/main/docs/images/examples/example_tendon_pulley.jpg",
+        "source_repo": "newton-physics/newton"
+      },
+      {
+        "local_path": "assets/proj_1/real_4.jpg",
+        "alt": "Newton Physics Replay Viewer",
+        "source_url": "https://raw.githubusercontent.com/newton-physics/newton/main/docs/images/examples/example_replay_viewer.jpg",
+        "source_repo": "newton-physics/newton"
+      }
+    ],
+    "videos": [],
+    "code_samples": [
+      {
+        "repo": "isaac-sim/IsaacLab",
+        "path": "docker/docker-compose.cloudxr-runtime.patch.yaml",
+        "url": "https://github.com/isaac-sim/IsaacLab/blob/main/docker/docker-compose.cloudxr-runtime.patch.yaml",
+        "snippet": "# Copyright (c) 2022-2026, The Isaac Lab Project Developers (https://github.com/isaac-sim/IsaacLab/blob/main/CONTRIBUTORS.md).\n# All rights reserved.\n#\n# SPDX-License-Identifier: BSD-3-Clause\n\nservices:\n  cloudxr-runtime:\n    image: ${CLOUDXR_RUNTIME_BASE_IMAGE_ARG}:${CLOUDXR_RUNTIME_VERSION_ARG}\n    ports:\n      - \"48010:48010/tcp\" # signaling\n      - \"47998:47998/udp\" # media\n      - \"47999:47999/udp\" # media\n      - \"48000:48000/udp\" # media\n      - \"48005:48005/udp\" # media\n      - \"48008:48008/udp\" # media\n      - \"48012:48012/udp\" # media\n    healthcheck:\n      test: [\"CMD\", \"test\", \"-S\", \"/openxr/run/ipc_cloudxr\"]\n      interval: 1s\n      timeout: 1s\n      retries: 10\n      start_period: 5s\n    environment:\n      - ACCEPT_EULA=${ACCEPT_EULA}\n    volumes:\n      - openxr-volume:/openxr:rw\n    deploy:\n      resources:\n        reservations:\n          devices:\n            - driver: nvidia\n              count: all"
+      },
+      {
+        "repo": "newton-physics/newton",
+        "path": ".agents/skills/example-testing/scripts/desktop.py",
+        "url": "https://github.com/newton-physics/newton/blob/main/.agents/skills/example-testing/scripts/desktop.py",
+        "snippet": "# SPDX-FileCopyrightText: Copyright (c) 2026 The Newton Developers\n# SPDX-License-Identifier: Apache-2.0\n\n\"\"\"Capture the desktop or send a smooth, window-relative drag.\"\"\"\n\nimport argparse\nimport subprocess\nimport time\nfrom pathlib import Path\n\nimport mss\nimport mss.tools\n\np = argparse.ArgumentParser()\nsub = p.add_subparsers(dest=\"action\", required=True)\ns = sub.add_parser(\"shot\")\ns.add_argument(\"path\")\nd = sub.add_parser(\"drag\")\nd.add_argument(\"window\")\nd.add_argument(\"button\", type=int)\nd.add_argument(\"coords\", type=int, nargs=4)\nd.add_argument(\"--modifier\", choices=[\"Shift_L\", \"Control_L\"])\na = p.parse_args()\n\n\ndef xdo(*args):\n    subprocess.run([\"xdotool\", *map(str, args)], check=True)\n\n\nif a.action == \"shot\":\n    Path(a.path).parent.mkdir(parents=True, exist_ok=True)\n    with mss.MSS(backend=\"xlib\") as screen:"
+      }
+    ]
+  },
+  "2": {
+    "repos": [
+      {
+        "repo": "NVIDIA-Omniverse-blueprints/digital-twins-for-fluid-simulation",
+        "branch": "main",
+        "stars": 150,
+        "language": "Python",
+        "description": "Reference implementation of real-time AI Physics in an interactive visualization and analysis workflow, applied to CFD and aerodynamics. ",
+        "tree_files_sample": [
+          ".github/ISSUE_TEMPLATE/bug_report_form.yml",
+          ".github/ISSUE_TEMPLATE/config.yml",
+          ".github/ISSUE_TEMPLATE/documentation_request_correction.yml",
+          ".github/ISSUE_TEMPLATE/documentation_request_new.yml",
+          ".github/ISSUE_TEMPLATE/feature_request_form.yml",
+          ".github/workflows/boundary-guard.yml",
+          "compose.yml",
+          "deploy/aws-cdk/app.py",
+          "deploy/helm/Chart.yaml",
+          "deploy/helm/values.yaml",
+          "skills/evals/run_eval.py",
+          "source/core/apps/omni.rtwt.kit",
+          "source/core/extensions/omni.rtwt.controller/python/app_state.py",
+          "source/core/extensions/omni.rtwt.inference/python/__init__.py",
+          "source/core/extensions/omni.rtwt.inference/python/extension.py"
+        ]
+      },
+      {
+        "repo": "NVIDIA/physicsnemo",
+        "branch": "main",
+        "stars": 3511,
+        "language": "Python",
+        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "tree_files_sample": [
+          ".github/ISSUE_TEMPLATE/bug_report.yml",
+          ".github/ISSUE_TEMPLATE/config.yml",
+          ".github/ISSUE_TEMPLATE/documentation_request.yml",
+          ".github/ISSUE_TEMPLATE/feature_request.yml",
+          ".github/ISSUE_TEMPLATE/research_paper.yml",
+          ".github/copy-pr-bot.yaml",
+          ".github/workflows/blossom-ci.yml",
+          ".github/workflows/codeowners-info.yml",
+          ".github/workflows/github-multigpu.yml",
+          ".github/workflows/github-nightly-uv.yml",
+          ".github/workflows/github-pr.yml",
+          ".github/workflows/install-ci.yml",
+          ".github/workflows/merge-queue-blossom-passthrough.yml",
+          ".github/workflows/regen-ci-deps-lock.yml",
+          ".github/workflows/release-prepare-mergeback.yml"
+        ]
+      },
+      {
+        "repo": "NVIDIA/warp",
+        "branch": "main",
+        "stars": 7407,
+        "language": "Python",
+        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "tree_files_sample": [
+          ".coderabbit.yml",
+          ".github/.dco.yml",
+          ".github/ISSUE_TEMPLATE/1-bug-report.yml",
+          ".github/ISSUE_TEMPLATE/2-feature-request.yml",
+          ".github/ISSUE_TEMPLATE/3-documentation.yml",
+          ".github/ISSUE_TEMPLATE/config.yml",
+          ".github/codecov.yml",
+          ".github/copy-pr-bot.yaml",
+          ".github/workflows/build-llvm-sdk.yml",
+          ".github/workflows/build-warp-builder-images.yml",
+          ".github/workflows/build-warp-cpp-test-env-image.yml",
+          ".github/workflows/changelog.yml",
+          ".github/workflows/ci.yml",
+          ".github/workflows/codeql.yml",
+          ".github/workflows/draft-release.yml"
+        ]
+      }
+    ],
+    "media": [
+      {
+        "local_path": "assets/proj_2/real_1.png",
+        "alt": "ShiftSUV Pressure & Wall-Shear Predictions",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/al_shiftsuv_field_predictions.png",
+        "source_repo": "NVIDIA/physicsnemo"
+      },
+      {
+        "local_path": "assets/proj_2/real_2.gif",
+        "alt": "PhysicsNeMo Datacenter CFD Rollout",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/datacenter_design_cfd.gif",
+        "source_repo": "NVIDIA/physicsnemo"
+      },
+      {
+        "local_path": "assets/proj_2/real_3.gif",
+        "alt": "PhysicsNeMo Vehicle Crash Deformation",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/crash/crash.gif",
+        "source_repo": "NVIDIA/physicsnemo"
+      }
+    ],
+    "videos": [
+      "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/stormcast_rollout.gif",
+      "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/underfill/G20.gif",
+      "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/crash/crash.gif",
+      "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/bloodflow_1d_mgn_results.gif",
+      "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/datacenter_design_cfd.gif",
+      "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/vfgn_doc/screw.gif"
+    ],
+    "code_samples": [
+      {
+        "repo": "NVIDIA-Omniverse-blueprints/digital-twins-for-fluid-simulation",
+        "path": "deploy/aws-cdk/app.py",
+        "url": "https://github.com/NVIDIA-Omniverse-blueprints/digital-twins-for-fluid-simulation/blob/main/deploy/aws-cdk/app.py",
+        "snippet": "#!/usr/bin/env python3\n\"\"\"CDK entry point for the Omniverse CAE Blueprint AWS deployment.\"\"\"\nimport os\nimport re\nimport aws_cdk as cdk\nfrom aws_cdk import Fn\nfrom stacks.config_stack import ConfigStack\nfrom stacks.network_stack import NetworkStack\nfrom stacks.compute_stack import ComputeStack\nfrom stacks.nim_compute_stack import NimComputeStack\nfrom stacks.connectivity_stack import ConnectivityStack\nfrom stacks.repo_artifact_stack import RepoArtifactStack\n\ntags = {\n    \"project\": \"caebluep\",\n    \"description\": \"CAE Blueprint on AWS Run\"\n}\n\napp = cdk.App()\n\n\ndef context_bool(name: str, default: bool) -> bool:\n    value = app.node.try_get_context(name)\n    if value is None:\n        return default\n    if isinstance(value, bool):\n        return value\n    if isinstance(value, str):\n        normalized = value.strip().lower()\n        if normalized in (\"1\", \"true\", \"yes\", \"y\", \"on\"):\n            return True\n        if normalized in (\"0\", \"false\", \"no\", \"n\", \"off\"):"
+      },
+      {
+        "repo": "NVIDIA/physicsnemo",
+        "path": "docs/img/mesh/domain_mesh_anatomy.py",
+        "url": "https://github.com/NVIDIA/physicsnemo/blob/main/docs/img/mesh/domain_mesh_anatomy.py",
+        "snippet": "# SPDX-FileCopyrightText: Copyright (c) 2023 - 2026 NVIDIA CORPORATION & AFFILIATES.\n# SPDX-FileCopyrightText: All rights reserved.\n# SPDX-License-Identifier: Apache-2.0\n#\n# Licensed under the Apache License, Version 2.0 (the \"License\");\n# you may not use this file except in compliance with the License.\n# You may obtain a copy of the License at\n#\n# http://www.apache.org/licenses/LICENSE-2.0\n#\n# Unless required by applicable law or agreed to in writing, software\n# distributed under the License is distributed on an \"AS IS\" BASIS,\n# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n# See the License for the specific language governing permissions and\n# limitations under the License.\n\n\"\"\"Draw the potential-flow cylinder DomainMesh of the User Guide and its three fields.\"\"\"\n\nfrom pathlib import Path\n\nimport matplotlib.pyplot as plt\nimport torch\nfrom _style import (\n    DIVERGING,\n    EDGE,\n    RESULT,\n    SECOND,\n    TEXT,\n    clean_axis,\n    mesh_label,\n    save,\n)"
+      }
+    ]
+  },
+  "3": {
+    "repos": [
+      {
+        "repo": "NVIDIA-Omniverse-blueprints/omniverse-dsx-blueprint-for-ai-factories",
+        "branch": "main",
+        "stars": 165,
+        "language": "TypeScript",
+        "description": "For developers, building AI factories demands coordinated planning across systems to optimize AI Factories. NVIDIA Omniverse Libraries and OpenUSD enable developers to to create digital twin solutions for design, simulation and operations of AI Factories.",
+        "tree_files_sample": [
+          ".github/ISSUE_TEMPLATE/bug_report.yml",
+          ".github/ISSUE_TEMPLATE/feature_request.yml",
+          ".github/ISSUE_TEMPLATE/question.yml",
+          "compose.yml",
+          "helm/dsx/Chart.yaml",
+          "helm/dsx/values.yaml",
+          "source/apps/dsx.kit",
+          "source/apps/dsx_nvcf.kit",
+          "source/apps/dsx_streaming.kit",
+          "source/extensions/dsx.setup_extension/dsx/setup_extension/tests/test_app_extensions.py",
+          "source/extensions/dsx.setup_extension/dsx/setup_extension/tests/test_app_startup.py",
+          "tools/containers/upload_kit_artifacts.py",
+          "tools/packman/packmanconf.py",
+          "tools/repoman/launch.py",
+          "tools/repoman/package.py"
+        ]
+      },
+      {
+        "repo": "NVIDIA-Omniverse/aif-pipeline-samples",
+        "branch": "main",
+        "stars": 52,
+        "language": "Python",
+        "description": "Sample scripts and presets for creating SimReady USD assets in NVIDIA Omniverse, with a focus on CAD ingestion and optimization workflows for digital twin and AI Factory applications.",
+        "tree_files_sample": [
+          ".github/workflows/docs.yml",
+          "asset_processor/extract_operations.py",
+          "asset_processor/server.py",
+          "asset_processor/server/__init__.py",
+          "asset_processor/server/app.py",
+          "asset_processor/server/utils.py",
+          "asset_processor/update_library.py",
+          "cli/aif_pipeline/__init__.py",
+          "cli/aif_pipeline/cli.py",
+          "cli/aif_pipeline/config.py",
+          "cli/examples/example_config.yaml",
+          "cli/examples/validation_config.yaml",
+          "cli/setup.py",
+          "cli/utils/generate_all_configs.py",
+          "cli/utils/generate_config.py"
+        ]
+      }
+    ],
+    "media": [
+      {
+        "local_path": "assets/proj_3/img_1.png",
+        "alt": "Workflow Diagram",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA-Omniverse-blueprints/omniverse-dsx-blueprint-for-ai-factories/main/readme-assets/workflow-diagram.png",
+        "source_repo": "NVIDIA-Omniverse-blueprints/omniverse-dsx-blueprint-for-ai-factories"
+      },
+      {
+        "local_path": "assets/proj_3/img_2.png",
+        "alt": "cpp_python_bindings.png",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA-Omniverse-blueprints/omniverse-dsx-blueprint-for-ai-factories/main/readme-assets/cpp_python_bindings.png",
+        "source_repo": "NVIDIA-Omniverse-blueprints/omniverse-dsx-blueprint-for-ai-factories"
+      },
+      {
+        "local_path": "assets/proj_3/img_3.png",
+        "alt": "kit_app_template_banner.png",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA-Omniverse-blueprints/omniverse-dsx-blueprint-for-ai-factories/main/readme-assets/kit_app_template_banner.png",
+        "source_repo": "NVIDIA-Omniverse-blueprints/omniverse-dsx-blueprint-for-ai-factories"
+      },
+      {
+        "local_path": "assets/proj_3/img_4.png",
+        "alt": "kit_base_editor.png",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA-Omniverse-blueprints/omniverse-dsx-blueprint-for-ai-factories/main/readme-assets/kit_base_editor.png",
+        "source_repo": "NVIDIA-Omniverse-blueprints/omniverse-dsx-blueprint-for-ai-factories"
+      }
+    ],
+    "videos": [],
+    "code_samples": [
+      {
+        "repo": "NVIDIA-Omniverse-blueprints/omniverse-dsx-blueprint-for-ai-factories",
+        "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+        "url": "https://github.com/NVIDIA-Omniverse-blueprints/omniverse-dsx-blueprint-for-ai-factories/blob/main/.github/ISSUE_TEMPLATE/bug_report.yml",
+        "snippet": "# SPDX-FileCopyrightText: Copyright (c) 2024 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n# SPDX-License-Identifier: LicenseRef-NvidiaProprietary\n#\n# NVIDIA CORPORATION, its affiliates and licensors retain all intellectual\n# property and proprietary rights in and to this material, related\n# documentation and any modifications thereto. Any use, reproduction,\n# disclosure or distribution of this material and related documentation\n# without an express license agreement from NVIDIA CORPORATION or\n# its affiliates is strictly prohibited.\n\nname: Bug Report\ndescription: File a bug report for the repository\ntitle: \"[BUG]: \"\nlabels: [\"bug\"]\n\nbody:\n  - type: markdown\n    attributes:\n      value: |\n        Thanks for taking the time to help Kit App Template and fill out this bug report!\n\n  - type: textarea\n    id: description\n    attributes:\n      label: Description\n      description: |\n        Describe the bug in detail\n      placeholder: |\n        Expected Behavior vs. Actual Behavior:\n    validations:\n      required: true\n"
+      },
+      {
+        "repo": "NVIDIA-Omniverse/aif-pipeline-samples",
+        "path": "asset_processor/server/app.py",
+        "url": "https://github.com/NVIDIA-Omniverse/aif-pipeline-samples/blob/main/asset_processor/server/app.py",
+        "snippet": "# SPDX-FileCopyrightText: Copyright (c) 2024-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n# SPDX-License-Identifier: MIT\n\"\"\"\nMain Flask application factory and entry point.\n\nThis module creates and configures the Flask application with all route blueprints.\n\"\"\"\n\nimport argparse\nimport os\n\nfrom flask import Flask, jsonify, render_template, send_from_directory\nfrom flask_cors import CORS\nfrom flask_wtf.csrf import CSRFError, CSRFProtect, generate_csrf\n\nfrom .routes import (\n    config_bp,\n    convert_bp,\n    files_bp,\n    library_bp,\n    metadata_bp,\n    optimize_bp,\n    run_bp,\n    validate_bp,\n)\n\n\ndef _session_secret() -> bytes:\n    \"\"\"Return a secret for Flask session signing (CSRF tokens, etc.).\n\n    Reads ``FLASK_SECRET_KEY`` from the environment when set, otherwise\n    generates a random 32-byte key on each startup.  A per-run random key"
+      }
+    ]
+  },
+  "4": {
+    "repos": [
+      {
+        "repo": "NVIDIA-AI-Blueprints/Multi-Agent-Intelligent-Warehouse",
+        "branch": "main",
+        "stars": 142,
+        "language": "Python",
+        "description": "An open blueprint for intelligent warehouse operations, combining agentic AI, governed warehouse state, decision intelligence, and controlled execution. Agents analyze & propose actions, while deterministic policy, approval, validation,  execution layers preserve safety, authority, & auditability.",
+        "tree_files_sample": [
+          ".github/dependabot.yml",
+          ".github/workflows/ci-cd.yml",
+          ".github/workflows/codeql.yml",
+          ".github/workflows/main.yml",
+          ".github/workflows/release.yml",
+          ".github/workflows/sonarqube.yml",
+          "agents/sops/labor/labor_constraint_assessment.v1.yaml",
+          "apps/api/__init__.py",
+          "apps/api/maiw_api/__init__.py",
+          "apps/api/maiw_api/app.py",
+          "apps/api/maiw_api/bootstrap.py",
+          "apps/api/maiw_api/config.py",
+          "apps/api/maiw_api/copilot/__init__.py",
+          "apps/api/maiw_api/copilot/context.py",
+          "apps/api/maiw_api/copilot/intent.py"
+        ]
+      },
+      {
+        "repo": "isaac-sim/IsaacSim",
+        "branch": "release/6.3",
+        "stars": 4584,
+        "language": "Python",
+        "description": "NVIDIA Isaac Sim\u2122 is an open-source application on NVIDIA Omniverse for developing, simulating, and testing AI-driven robots in realistic virtual environments.",
+        "tree_files_sample": [
+          ".claude/skills/data-collection-sim/scripts/minimal_sdg_pipeline.py",
+          ".claude/skills/data-collection-sim/scripts/production_capture_qa.py",
+          ".claude/skills/data-collection-sim/scripts/production_qa_config.yaml",
+          ".claude/skills/data-collection-sim/scripts/shelf_pose_grid_capture.py",
+          ".claude/skills/data-collection-sim/scripts/warehouse_sdg.py",
+          ".claude/skills/isaac-sim-headless-deployment/scripts/batch_simulation.py",
+          ".claude/skills/isaac-sim-installation/scripts/diagnose_logs.py",
+          ".claude/skills/isaac-sim-installation/scripts/install_binary.py",
+          ".claude/skills/isaac-sim-installation/scripts/install_container.py",
+          ".claude/skills/isaac-sim-installation/scripts/install_python.py",
+          ".claude/skills/isaac-sim-installation/scripts/preflight.py",
+          ".claude/skills/isaac-sim-installation/scripts/validate_install.py",
+          ".claude/skills/isaac-sim-remote/scripts/app_screenshot.py",
+          ".claude/skills/isaac-sim-remote/scripts/camera_control.py",
+          ".claude/skills/isaac-sim-remote/scripts/capture_annotator.py"
+        ]
+      }
+    ],
+    "media": [
+      {
+        "local_path": "assets/proj_4/real_1.png",
+        "alt": "MAIW Runtime Pipeline",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA-AI-Blueprints/Multi-Agent-Intelligent-Warehouse/main/docs/architecture/diagrams/maiw-runtime-pipeline.png",
+        "source_repo": "NVIDIA-AI-Blueprints/Multi-Agent-Intelligent-Warehouse"
+      },
+      {
+        "local_path": "assets/proj_4/real_2.png",
+        "alt": "Warehouse Assistant Architecture",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA-AI-Blueprints/Multi-Agent-Intelligent-Warehouse/main/docs/architecture/diagrams/warehouse-assistant-architecture.png",
+        "source_repo": "NVIDIA-AI-Blueprints/Multi-Agent-Intelligent-Warehouse"
+      }
+    ],
+    "videos": [],
+    "code_samples": [
+      {
+        "repo": "NVIDIA-AI-Blueprints/Multi-Agent-Intelligent-Warehouse",
+        "path": ".github/workflows/main.yml",
+        "url": "https://github.com/NVIDIA-AI-Blueprints/Multi-Agent-Intelligent-Warehouse/blob/main/.github/workflows/main.yml",
+        "snippet": "name: Multi-Agent-Intelligent-Warehouse deployment test\n\n# This workflow strictly follows the 12-step deployment procedure from DEPLOYMENT.md:\n# 1. Clone repository\n# 2. Verify Node.js version (check_node_version.sh)\n# 3. Setup environment (setup_environment.sh)\n# 4. Configure environment variables (.env in deploy/compose/)\n# 5. Start infrastructure services (dev_up.sh)\n# 6. Wait for wosa-llm-nim (GET /v1/health/ready on :8000, up to 20 min, every 2 min)\n# 7. Run database migrations (5 SQL files via Docker Compose)\n# 8. Generate demo data (quick_demo_data.py)\n# 9. Generate historical demand data (generate_historical_demand.py)\n# 10. (Optional) Install RAPIDS GPU acceleration (install_rapids.sh)\n# 11. Start API server (start_server.sh)\n# 12. Start frontend (npm install + npm start)\n#\n# Post-deployment verification:\n# - Health checks: /health, /api/v1/health, /api/v1/health/simple\n# - Access points: Frontend (3001), API (8001), Docs, Metrics\n# - Integration tests\n# - MAIW UI tests: pytest -m maiw (blueprint-github-test image, --maiw-playground-url)\n\n# Not on pull requests: this job runs on a self-hosted GPU runner with\n# repository credentials, and pull request code (whose workflow files the\n# pull request itself can change) must not run there. It runs after merge,\n# and a maintainer can run it on a branch with workflow_dispatch\n# (docs/operations/MERGE_PROTECTION.md).\non:\n  push:\n    branches:\n      - main\n  workflow_dispatch:"
+      },
+      {
+        "repo": "isaac-sim/IsaacSim",
+        "path": ".claude/skills/data-collection-sim/scripts/minimal_sdg_pipeline.py",
+        "url": "https://github.com/isaac-sim/IsaacSim/blob/release/6.3/.claude/skills/data-collection-sim/scripts/minimal_sdg_pipeline.py",
+        "snippet": "#!/usr/bin/env python3\n# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n# SPDX-License-Identifier: Apache-2.0\n#\n# Licensed under the Apache License, Version 2.0 (the \"License\");\n# you may not use this file except in compliance with the License.\n# You may obtain a copy of the License at\n#\n# http://www.apache.org/licenses/LICENSE-2.0\n#\n# Unless required by applicable law or agreed to in writing, software\n# distributed under the License is distributed on an \"AS IS\" BASIS,\n# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n# See the License for the specific language governing permissions and\n# limitations under the License.\n\n\"\"\"Minimal static-scene SDG pipeline using Isaac Sim Replicator.\n\nCaptures annotated RGB, depth, segmentation, and bounding-box frames to disk\nvia BasicWriter.  Run with $ISAAC_SIM_DIR/python.sh.\n\"\"\"\n\nimport tempfile\nfrom pathlib import Path\n\n# DLSS execMode 2 == \"Quality\" preset (see rtx/post/dlss/execMode setting docs).\n_DLSS_EXEC_MODE_QUALITY = 2\n# Render product resolution (width, height) for the capture camera.\n_RENDER_RESOLUTION = (1280, 720)\n# Static-scene capture freezes the timeline: no time advances between frames.\n_STATIC_DELTA_TIME = 0.0\n_DEFAULT_OUTPUT_DIR = str(Path(tempfile.gettempdir()) / \"sdg_output\")"
+      }
+    ]
+  },
+  "5": {
+    "repos": [
+      {
+        "repo": "puloktarafder/SionnaRTStudio",
+        "branch": "main",
+        "stars": 19,
+        "language": "TypeScript",
+        "description": "Browser-based wireless digital twin with NVIDIA Sionna RT GPU ray tracing \u2014 OSM scenes, multipath links, coverage maps, and receiver mobility",
+        "tree_files_sample": [
+          "backend/__init__.py",
+          "backend/handover.py",
+          "backend/linklevel.py",
+          "backend/linkphy.py",
+          "backend/main.py",
+          "backend/models.py",
+          "backend/runtime_env.py",
+          "backend/scene_build.py",
+          "backend/scene_export.py",
+          "backend/solver.py",
+          "backend/tests/__init__.py",
+          "backend/tests/test_handover.py",
+          "backend/tests/test_linklevel.py",
+          "backend/tests/test_runtime_env.py",
+          "backend/tests/test_scene_export.py"
+        ]
+      },
+      {
+        "repo": "AnubhabBanerjee/sionna-munich-ai-ran",
+        "branch": "main",
+        "stars": 2,
+        "language": "Python",
+        "description": "GPU-accelerated Network Digital Twin for AI-RAN experiments in Munich. Powered by NVIDIA Sionna RT and PyTorch for ray-traced RF simulation. Includes real-world Munich simulation, Mitsuba 3 backend, and finite-difference Adam optimization for antenna tuning. Automated KPI reporting (SINR/throughput) and coverage mapping for 6G R&D workflows",
+        "tree_files_sample": [
+          "run_experiment.py",
+          "src/__init__.py",
+          "src/image_creator.py",
+          "src/kpi_creator.py",
+          "src/nn_optimizer.py",
+          "src/radio_optimization.py",
+          "src/radiomap_builder.py",
+          "src/report_generator.py",
+          "src/scene_builder.py",
+          "verify_setup.py"
+        ]
+      },
+      {
+        "repo": "NVlabs/sionna",
+        "branch": "main",
+        "stars": 1709,
+        "language": "Jupyter Notebook",
+        "description": "Sionna: An Open-Source Library for Research on Communication Systems",
+        "tree_files_sample": [
+          ".github/workflows/codeql-analysis.yml",
+          ".github/workflows/dco-check.yml",
+          "doc/serve.py",
+          "doc/source/conf.py",
+          "src/sionna/__init__.py",
+          "src/sionna/_validation.py",
+          "src/sionna/phy/channel/apply_ofdm_channel.py",
+          "src/sionna/phy/channel/apply_time_channel.py",
+          "src/sionna/phy/mapping.py",
+          "src/sionna/phy/nr/layer_mapping.py",
+          "src/sionna/phy/ofdm/demodulator.py",
+          "test/conftest.py",
+          "test/unit/nr/test_layer_mapper.py",
+          "test/unit/ofdm/test_ofdm_demodulator.py",
+          "test/unit/test_block.py"
+        ]
+      }
+    ],
+    "media": [
+      {
+        "local_path": "assets/proj_5/img_1.png",
+        "alt": "img_1.png",
+        "source_url": "https://raw.githubusercontent.com/puloktarafder/SionnaRTStudio/main/assets/SionnaRTStudio-bone.png",
+        "source_repo": "puloktarafder/SionnaRTStudio"
+      },
+      {
+        "local_path": "assets/proj_5/img_2.png",
+        "alt": "16QAM.png",
+        "source_url": "https://raw.githubusercontent.com/NVlabs/sionna/main/doc/source/phy/figures/16QAM.png",
+        "source_repo": "NVlabs/sionna"
+      },
+      {
+        "local_path": "assets/proj_5/img_3.png",
+        "alt": "16QAM_noisy.png",
+        "source_url": "https://raw.githubusercontent.com/NVlabs/sionna/main/doc/source/phy/figures/16QAM_noisy.png",
+        "source_repo": "NVlabs/sionna"
+      },
+      {
+        "local_path": "assets/proj_5/img_4.png",
+        "alt": "3GPP_TR_38900_Table_7_7_3_1.png",
+        "source_url": "https://raw.githubusercontent.com/NVlabs/sionna/main/doc/source/phy/figures/3GPP_TR_38900_Table_7_7_3_1.png",
+        "source_repo": "NVlabs/sionna"
+      }
+    ],
+    "videos": [],
+    "code_samples": [
+      {
+        "repo": "puloktarafder/SionnaRTStudio",
+        "path": "backend/main.py",
+        "url": "https://github.com/puloktarafder/SionnaRTStudio/blob/main/backend/main.py",
+        "snippet": "\"\"\"FastAPI app exposing exactly what the React frontend calls.\n\nCore endpoints (camelCase JSON, matching src/types.ts):\n  GET  /api/health\n  POST /api/solve     {tx, rx, buildings, freqGhz} -> {paths, metrics}\n  POST /api/radiomap  {tx, buildings, freqGhz, gridSize, gridHeight} -> RadioMapGrid\n  POST /api/mobility  {txs, rx, buildings, waypoints, ...} -> {steps, execution}\n  POST /api/cir       link + OFDM grid -> CIR/CFR file\n  POST /api/linkkpi   link + OFDM grid -> Shannon-capacity link KPIs\n  POST /api/phyber    link + PUSCH config -> BER/BLER sweep job (optional PHY pkg)\n  GET  /api/phyber/{jobId}  poll a running sweep -> progress/result\n  POST /api/channel-grid  tx + receiver cells + OFDM grid -> ray-traced CFR file\n  POST /api/scene-export  buildings + devices -> standalone Sionna RT scene ZIP\n\nReal NVIDIA Sionna RT ray tracing runs here (needs an NVIDIA GPU + CUDA Mitsuba\nvariant). Solves are serialized with a lock because the Sionna/Mitsuba runtime is\nnot re-entrant.\n\"\"\"\nfrom __future__ import annotations\n\nimport io\nimport importlib.metadata\nimport json\nimport platform\nimport threading\nimport time\nimport traceback\nimport zipfile\n\n# Homebrew LLVM is keg-only. Configure Dr.Jit before importing Mitsuba so\n# direct uvicorn launches work as reliably as setup.sh/run.sh on macOS.\nfrom .runtime_env import configure_drjit_llvm_path"
+      },
+      {
+        "repo": "AnubhabBanerjee/sionna-munich-ai-ran",
+        "path": "run_experiment.py",
+        "url": "https://github.com/AnubhabBanerjee/sionna-munich-ai-ran/blob/main/run_experiment.py",
+        "snippet": "# Install the Agg backend before Sionna imports Matplotlib so PNG export stays headless-safe.\nimport matplotlib\n\nmatplotlib.use(\"Agg\")\n# Import filesystem paths so the baseline PNG lands under the repository ``images/`` folder.\nfrom pathlib import Path\n# Import Munich scene loading and NodeB attachment helpers used by the experiment driver.\nfrom src.scene_builder import build_minimal_munich_scene, add_nodeBs\n# Import the baseline radio-map builder that traces coverage before optimization runs.\nfrom src.radiomap_builder import create_baseline_radio_map\n# Import the PNG exporter for planar radio-map snapshots at arbitrary experiment stages.\nfrom src.image_creator import save_radio_map_coverage_png\n# Import the KPI exporter that writes CSV snapshots beside PNG coverage artifacts.\nfrom src.kpi_creator import save_kpis_to_directory\n# Import the orientation sweep / future training loop driver from the optimization module.\nfrom src.radio_optimization import run_orientation_optimization_loop\n\n\ndef main():\n    # Anchor absolute paths relative to this script so runs work from any working directory.\n    repo_root = Path(__file__).resolve().parent\n    # Load the Munich RT scene first\u2014this establishes geometry and materials for all later steps.\n    scene = build_minimal_munich_scene()\n    # Attach two gNodeB transmitters using positions, aim point, and power from ``config.ini``.\n    scene = add_nodeBs(scene)\n    # Compute the baseline planar radio map using ``[planar_array]`` and ``[radio_map_baseline]`` from ``config.ini``.\n    baseline_radio_map = create_baseline_radio_map(scene)\n    # Persist enabled KPI scalars from ``[kpi]`` into ``data/baseline`` as CSV for spreadsheet analysis.\n    kpi_csv_path = save_kpis_to_directory(\n        baseline_radio_map,\n        repo_root / \"data\" / \"baseline\",\n        filename=\"baseline_kpis.csv\","
+      }
+    ]
+  },
+  "6": {
+    "repos": [
+      {
+        "repo": "Project-MONAI/monai-physio",
+        "branch": "main",
+        "stars": 140,
+        "language": "Python",
+        "description": "Generate anatomic models in Omniverse with physiological motion derived from medical images.",
+        "tree_files_sample": [
+          ".github/ISSUE_TEMPLATE/bug_report.yml",
+          ".github/ISSUE_TEMPLATE/config.yml",
+          ".github/ISSUE_TEMPLATE/docs_issue.yml",
+          ".github/ISSUE_TEMPLATE/feature_request.yml",
+          ".github/actionlint.yaml",
+          ".github/scripts/build_dashboard.py",
+          ".github/workflows/ci.yml",
+          ".github/workflows/docs.yml",
+          ".github/workflows/nightly-health.yml",
+          ".github/workflows/release.yml",
+          ".pre-commit-config.yaml",
+          ".readthedocs.yaml",
+          "data/DirLab-4DCT/fix_downloaded_data.py",
+          "data/TCIA-4DLung/convert.py",
+          "docs/conf.py"
+        ]
+      },
+      {
+        "repo": "NVIDIA/warp",
+        "branch": "main",
+        "stars": 7407,
+        "language": "Python",
+        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "tree_files_sample": [
+          ".coderabbit.yml",
+          ".github/.dco.yml",
+          ".github/ISSUE_TEMPLATE/1-bug-report.yml",
+          ".github/ISSUE_TEMPLATE/2-feature-request.yml",
+          ".github/ISSUE_TEMPLATE/3-documentation.yml",
+          ".github/ISSUE_TEMPLATE/config.yml",
+          ".github/codecov.yml",
+          ".github/copy-pr-bot.yaml",
+          ".github/workflows/build-llvm-sdk.yml",
+          ".github/workflows/build-warp-builder-images.yml",
+          ".github/workflows/build-warp-cpp-test-env-image.yml",
+          ".github/workflows/changelog.yml",
+          ".github/workflows/ci.yml",
+          ".github/workflows/codeql.yml",
+          ".github/workflows/draft-release.yml"
+        ]
+      },
+      {
+        "repo": "NVIDIA/BioNeMo",
+        "branch": "main",
+        "stars": 82,
+        "language": "Python / OpenUSD",
+        "description": "NVIDIA BioNeMo",
+        "tree_files_sample": []
+      }
+    ],
+    "media": [
+      {
+        "local_path": "assets/proj_6/real_1.gif",
+        "alt": "1D Hemodynamic Bloodflow Graph Network",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/bloodflow_1d_mgn_results.gif",
+        "source_repo": "NVIDIA/physicsnemo"
+      },
+      {
+        "local_path": "assets/proj_6/img_2.png",
+        "alt": "NVIDIA Warp Fluid Simulation Kernel",
+        "source_url": "https://media.githubusercontent.com/media/NVIDIA/warp/refs/heads/main/docs/img/examples/core_fluid.png",
+        "source_repo": "NVIDIA/warp"
+      },
+      {
+        "local_path": "assets/proj_6/img_3.png",
+        "alt": "NVIDIA Warp Mesh Simulation Kernel",
+        "source_url": "https://media.githubusercontent.com/media/NVIDIA/warp/refs/heads/main/docs/img/examples/core_mesh.png",
+        "source_repo": "NVIDIA/warp"
+      },
+      {
+        "local_path": "assets/proj_6/img_4.png",
+        "alt": "NVIDIA Warp NanoVDB Volume",
+        "source_url": "https://media.githubusercontent.com/media/NVIDIA/warp/refs/heads/main/docs/img/examples/core_nvdb.png",
+        "source_repo": "NVIDIA/warp"
+      }
+    ],
+    "videos": [],
+    "code_samples": [
+      {
+        "repo": "Project-MONAI/monai-physio",
+        "path": "experiments/BloodFlow-3D-FSI-Simpleware-Warp/prepare.py",
+        "url": "https://github.com/Project-MONAI/monai-physio/blob/main/experiments/BloodFlow-3D-FSI-Simpleware-Warp/prepare.py",
+        "snippet": "\"\"\"Prepare the candidate-20 blood and wall meshes for the FSI demonstration.\n\nThe Simpleware candidate-20 ``geometry.npz`` holds one point array shared by\na blood (fluid) and a wall (solid) tetrahedral mesh that meet on exactly\nshared triangles. Only that file is read; the stale per-mesh fields of its\n``ports.json`` are not. Both meshes are compacted to their own vertices,\nports are recomputed from the face regions, and each port gets a clamped wall\ncollar: the wall vertices at or beyond the cap plane, within\n``collar_margin_m`` of the rim, that connect to it (the wall overhangs the\ncaps by up to about 2 mm). The inlet waveform is written by the 1D\nexperiment's ``prepare.py``.\n\"\"\"\n\nfrom __future__ import annotations\n\nimport argparse\nimport json\nfrom pathlib import Path\nfrom typing import Any\n\nimport numpy as np\nfrom scipy import sparse\nfrom scipy.sparse import csgraph\n\nROOT = Path(__file__).resolve().parent\nREPOSITORY = ROOT.parents[1]\n\n\ndef compact(tetrahedra: np.ndarray) -> tuple[np.ndarray, np.ndarray]:\n    \"\"\"Return the used point ids and the tetrahedra renumbered over them.\"\"\"\n    ids, inverse = np.unique(tetrahedra, return_inverse=True)\n    return ids, inverse.reshape(tetrahedra.shape)"
+      },
+      {
+        "repo": "NVIDIA/warp",
+        "path": ".gitlab/ci/asv-main.yml",
+        "url": "https://github.com/NVIDIA/warp/blob/main/.gitlab/ci/asv-main.yml",
+        "snippet": "# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n# SPDX-License-Identifier: Apache-2.0\n\n# ==============================================================================\n# ASV Main-Branch Benchmarking Child Pipeline\n#\n# Runs Warp's airspeed velocity (ASV) benchmark suite on main, comparing it\n# with its previous state on the same GTL performance machine. Job templates\n# live in asv-common.yml.\n#\n# Structure:\n#   - `linux-x86_64 cu13 asv build` (stage: build): compiles wheels for the\n#     baseline and the current commit, as in asv-mr.yml.\n#   - `linux-x86_64 cu13 asv {l40,rtxpro6000,b200}` (stage: test): run for\n#     each push to main that changes Warp or the ASV CI files, against the\n#     main tip before the push (`asv main benchmarks` in /.gitlab-ci.yml).\n#   - Each job runs the whole suite in one booking. No job is allowed to\n#     fail, so a regression, or a pool that stays busy until the job times\n#     out, fails the main pipeline and sends the usual failure emails.\n# ==============================================================================\n\ninclude:\n  - /.gitlab/ci/common.yml\n  - /.gitlab/ci/asv-common.yml\n\nworkflow:\n  # Child pipelines don't inherit the parent's workflow:auto_cancel. Without\n  # this, the next push to main cancels the running benchmarks.\n  auto_cancel:\n    on_new_commit: none\n  rules:\n    - if: $CI_PIPELINE_SOURCE == \"parent_pipeline\""
+      }
+    ]
+  },
+  "7": {
+    "repos": [
+      {
+        "repo": "NVIDIA/cosmos",
+        "branch": "main",
+        "stars": 12533,
+        "language": "Python / OpenUSD",
+        "description": "NVIDIA Cosmos is an open platform of world models, datasets, and tools that enables developers to build Physical AI for robots, autonomous vehicles, smart infrastructure, and more.",
+        "tree_files_sample": []
+      },
+      {
+        "repo": "nvidia-cosmos/cosmos-predict1",
+        "branch": "main",
+        "stars": 477,
+        "language": "Jupyter Notebook",
+        "description": "Cosmos-Predict1 is a collection of general-purpose world foundation models for Physical AI that can be fine-tuned into customized world models for downstream applications.",
+        "tree_files_sample": [
+          ".github/workflows/lint.yml",
+          ".github/workflows/test.yml",
+          ".pre-commit-config.yaml",
+          "cosmos-predict1.yaml",
+          "cosmos_predict1/__init__.py",
+          "cosmos_predict1/autoregressive/__init__.py",
+          "cosmos_predict1/autoregressive/configs/inference/inference_config.py",
+          "cosmos_predict1/autoregressive/diffusion_decoder/config/inference/cosmos_diffusiondecoder_7b.py",
+          "cosmos_predict1/autoregressive/diffusion_decoder/inference.py",
+          "cosmos_predict1/autoregressive/inference/__init__.py",
+          "cosmos_predict1/autoregressive/inference/base.py",
+          "cosmos_predict1/autoregressive/inference/video2world.py",
+          "cosmos_predict1/autoregressive/inference/world_generation_pipeline.py",
+          "cosmos_predict1/autoregressive/model.py",
+          "cosmos_predict1/autoregressive/train.py"
+        ]
+      },
+      {
+        "repo": "NVIDIA-Omniverse/kit-app-template",
+        "branch": "main",
+        "stars": 1157,
+        "language": "Python",
+        "description": "Omniverse Kit App Template",
+        "tree_files_sample": [
+          ".github/ISSUE_TEMPLATE/bug_report.yml",
+          ".github/ISSUE_TEMPLATE/feature_request.yml",
+          ".github/ISSUE_TEMPLATE/question.yml",
+          ".vscode/template_builder.py",
+          "templates/apps/kit_base_editor/kit_base_editor.kit",
+          "templates/apps/kit_service/kit_service.kit",
+          "templates/apps/streaming_configs/default_stream.kit",
+          "templates/apps/streaming_configs/nvcf_stream.kit",
+          "templates/apps/usd_composer/omni.usd_composer.kit",
+          "templates/apps/usd_explorer/omni.usd_explorer.kit",
+          "templates/apps/usd_viewer/omni.usd_viewer.kit",
+          "templates/extensions/basic_python_binding/template/python/impl/example_pybind_extension.py",
+          "templates/extensions/basic_python_binding/template/python/tests/test_pybind_example.py",
+          "templates/extensions/usd_composer.setup/template/{{python_module_path}}/__init__.py",
+          "templates/extensions/usd_composer.setup/template/{{python_module_path}}/extension.py"
+        ]
+      }
+    ],
+    "media": [
+      {
+        "local_path": "assets/proj_7/img_2.gif",
+        "alt": "img_2.gif",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA/cosmos/main/assets/demos/physics_newton_cradle.gif",
+        "source_repo": "NVIDIA/cosmos"
+      },
+      {
+        "local_path": "assets/proj_7/img_3.gif",
+        "alt": "img_3.gif",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA/cosmos/main/assets/demos/transfer_worldscenario.gif",
+        "source_repo": "NVIDIA/cosmos"
+      },
+      {
+        "local_path": "assets/proj_7/img_4.gif",
+        "alt": "img_4.gif",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA/cosmos/main/assets/demos/policy_screwdriver.gif",
+        "source_repo": "NVIDIA/cosmos"
+      }
+    ],
+    "videos": [
+      "https://github.com/user-attachments/assets/8abcc5d0-0840-47ae-8f95-10fc0dae7092",
+      "https://github.com/user-attachments/assets/d598af27-55de-4bc9-b68e-24b70876be9f"
+    ],
+    "code_samples": [
+      {
+        "repo": "nvidia-cosmos/cosmos-predict1",
+        "path": "cosmos_predict1/autoregressive/train.py",
+        "url": "https://github.com/nvidia-cosmos/cosmos-predict1/blob/main/cosmos_predict1/autoregressive/train.py",
+        "snippet": "# SPDX-FileCopyrightText: Copyright (c) 2025 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n# SPDX-License-Identifier: Apache-2.0\n#\n# Licensed under the Apache License, Version 2.0 (the \"License\");\n# you may not use this file except in compliance with the License.\n# You may obtain a copy of the License at\n#\n# http://www.apache.org/licenses/LICENSE-2.0\n#\n# Unless required by applicable law or agreed to in writing, software\n# distributed under the License is distributed on an \"AS IS\" BASIS,\n# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n# See the License for the specific language governing permissions and\n# limitations under the License.\n\nimport argparse\nimport importlib\nimport os\n\nfrom loguru import logger as logging\nfrom megatron.core.tensor_parallel.random import model_parallel_cuda_manual_seed\nfrom omegaconf import OmegaConf\n\nfrom cosmos_predict1.utils import misc\nfrom cosmos_predict1.utils.config_helper import get_config_module, override\nfrom cosmos_predict1.utils.lazy_config import instantiate\nfrom cosmos_predict1.utils.lazy_config.lazy import LazyConfig\n\n\n@misc.timer(\"instantiate LLM\")\ndef instantiate_model(config, trainer) -> None:\n    model_parallel_cuda_manual_seed(config.trainer.seed)"
+      },
+      {
+        "repo": "NVIDIA-Omniverse/kit-app-template",
+        "path": "templates/extensions/basic_python_binding/template/python/impl/example_pybind_extension.py",
+        "url": "https://github.com/NVIDIA-Omniverse/kit-app-template/blob/main/templates/extensions/basic_python_binding/template/python/impl/example_pybind_extension.py",
+        "snippet": "## Copyright (c) 2022, NVIDIA CORPORATION.  All rights reserved.\n##\n## NVIDIA CORPORATION and its licensors retain all intellectual property\n## and proprietary rights in and to this software, related documentation\n## and any modifications thereto.  Any use, reproduction, disclosure or\n## distribution of this software and related documentation without an express\n## license agreement from NVIDIA CORPORATION is strictly prohibited.\n##\nimport omni.ext\nfrom ..{{ library_name }} import *\n\n# Global public interface object.\n_bound_interface = None\n\n# Public API.\ndef get_bound_interface() -> {{ interface_name }}:\n    return _bound_interface\n\n\n# Use the extension entry points to acquire and release the interface.\nclass ExamplePybindExtension(omni.ext.IExt):\n    def __init__(self):\n        super().__init__()\n\n        global _bound_interface\n        _bound_interface = acquire_bound_interface()\n\n    def on_shutdown(self):\n        global _bound_interface\n        release_bound_interface(_bound_interface)\n        _bound_interface = None"
+      }
+    ]
+  },
+  "8": {
+    "repos": [
+      {
+        "repo": "NVIDIA/earth2studio",
+        "branch": "main",
+        "stars": 1277,
+        "language": "Python",
+        "description": "Open-source deep-learning framework for exploring, building and deploying AI weather/climate workflows.",
+        "tree_files_sample": [
+          ".github/ISSUE_TEMPLATE/bug_report.yml",
+          ".github/ISSUE_TEMPLATE/chore.yml",
+          ".github/ISSUE_TEMPLATE/config.yml",
+          ".github/ISSUE_TEMPLATE/documentation_request.yml",
+          ".github/ISSUE_TEMPLATE/feature_request.yml",
+          ".github/copy-pr-bot.yaml",
+          ".github/workflows/e2s-ci-coverage.yml",
+          ".github/workflows/e2s-ci-test-main.yml",
+          ".github/workflows/e2s-ci-test-pr.yml",
+          ".github/workflows/e2s-docs-full.yml",
+          ".github/workflows/e2s-docs-light.yml",
+          ".github/workflows/request-nvskills-ci.yml",
+          ".github/workflows/util-build-docker-ci-lite.yml",
+          ".github/workflows/util-clear-cache.yml",
+          ".github/workflows/zizmor.yml"
+        ]
+      },
+      {
+        "repo": "NVIDIA-Omniverse/OpenUSD-plugin-samples",
+        "branch": "main",
+        "stars": 111,
+        "language": "C++",
+        "description": "OpenUSD schema extension samples, build tools, and sample Kit extensions that use those schema extensions.",
+        "tree_files_sample": [
+          "bootstrap.py",
+          "scripts/setup.py",
+          "src/hydra-plugins/omniWarpSceneIndex/oceanSim/__init__.py",
+          "src/hydra-plugins/omniWarpSceneIndex/oceanSim/preferences.py",
+          "src/hydra-plugins/omniWarpSceneIndex/oceanSim/preferencesUI.py",
+          "src/hydra-plugins/omniWarpSceneIndex/oceanSim/preferencesUI_pyside6.py",
+          "tools/packman/packmanconf.py",
+          "tools/repoman/repoman.py"
+        ]
+      }
+    ],
+    "media": [
+      {
+        "local_path": "assets/proj_8/real_1.png",
+        "alt": "Earth2Studio AI Weather Forecasting",
+        "source_url": "https://huggingface.co/datasets/nvidia/earth2studio-assets/resolve/main/readme/v2/earth2studio-readme-hero.png?v2",
+        "source_repo": "NVIDIA/earth2studio"
+      },
+      {
+        "local_path": "assets/proj_8/real_2.gif",
+        "alt": "StormCast Kilometric Weather Rollout",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA/physicsnemo/main/docs/img/stormcast_rollout.gif",
+        "source_repo": "NVIDIA/physicsnemo"
+      },
+      {
+        "local_path": "assets/proj_8/real_3.png",
+        "alt": "OpenUSD Geospatial / Plugin Sample",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA-Omniverse/OpenUSD-plugin-samples/main/images/edf_plugin_example.png",
+        "source_repo": "NVIDIA-Omniverse/OpenUSD-plugin-samples"
+      }
+    ],
+    "videos": [],
+    "code_samples": [
+      {
+        "repo": "NVIDIA/earth2studio",
+        "path": ".github/workflows/e2s-ci-test-main.yml",
+        "url": "https://github.com/NVIDIA/earth2studio/blob/main/.github/workflows/e2s-ci-test-main.yml",
+        "snippet": "# SPDX-FileCopyrightText: Copyright (c) 2024-2026 NVIDIA CORPORATION & AFFILIATES.\n# SPDX-FileCopyrightText: All rights reserved.\n# SPDX-License-Identifier: Apache-2.0\n#\n# Licensed under the Apache License, Version 2.0 (the \"License\");\n# you may not use this file except in compliance with the License.\n# You may obtain a copy of the License at\n#\n# http://www.apache.org/licenses/LICENSE-2.0\n#\n# Unless required by applicable law or agreed to in writing, software\n# distributed under the License is distributed on an \"AS IS\" BASIS,\n# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n# See the License for the specific language governing permissions and\n# limitations under the License.\n\nname: e2s-ci-test-main\n\non:\n  push:\n    branches:\n      - main\n      - \"*-rc\"\n  workflow_dispatch:\n    inputs:\n      live:\n        description: Live data-test selection mode\n        type: choice\n        default: all\n        options:\n          - all\n          - changed"
+      },
+      {
+        "repo": "NVIDIA-Omniverse/OpenUSD-plugin-samples",
+        "path": "src/hydra-plugins/omniWarpSceneIndex/oceanSim/__init__.py",
+        "url": "https://github.com/NVIDIA-Omniverse/OpenUSD-plugin-samples/blob/main/src/hydra-plugins/omniWarpSceneIndex/oceanSim/__init__.py",
+        "snippet": "from pxr import Tf\nfrom pxr.Usdviewq.plugin import PluginContainer\nfrom .preferences import Preferences\n\ndef launchPreferences(usdviewApi):\n    prim = usdviewApi.stage.GetPrimAtPath(\"/World/grid/Grid\")\n    attr = prim.GetAttribute(\"warp:sourceFile\")\n    _preferencesDlg = Preferences(usdviewApi.qMainWindow, attr)\n    _preferencesDlg.show()\n    _preferencesDlg = None\n\nclass OceanSimPluginContainer(PluginContainer):\n\n    def registerPlugins(self, plugRegistry, usdviewApi):\n\n        self._launchPreferences = plugRegistry.registerCommandPlugin(\n            \"OceanSimPluginContainer.launchPreferences\",\n            \"Launch Preferences\",\n            launchPreferences)\n\n    def configureView(self, plugRegistry, plugUIBuilder):\n\n        tutMenu = plugUIBuilder.findOrCreateMenu(\"OceanSim\")\n        tutMenu.addItem(self._launchPreferences)\n\nTf.Type.Define(OceanSimPluginContainer)"
+      }
+    ]
+  },
+  "9": {
+    "repos": [
+      {
+        "repo": "NVIDIA-Omniverse/usd-exchange-samples",
+        "branch": "main",
+        "stars": 31,
+        "language": "Python",
+        "description": "The samples use the OpenUSD and the OpenUSD Exchange SDK to demonstrate how to author consistent and correct USD.",
+        "tree_files_sample": [
+          "source/python/all.py",
+          "source/python/createAssembly.py",
+          "source/python/createAsset.py",
+          "source/python/createCameras.py",
+          "source/python/createCurves.py",
+          "source/python/createLights.py",
+          "source/python/createMaterials.py",
+          "source/python/createMesh.py",
+          "source/python/createPhysics.py",
+          "source/python/createReferences.py",
+          "source/python/createSkeleton.py",
+          "source/python/createStage.py",
+          "source/python/createTransforms.py",
+          "source/python/setDisplayNames.py",
+          "source/python/setSemantics.py"
+        ]
+      },
+      {
+        "repo": "NVIDIA-Omniverse/USD-Tutorials-And-Examples",
+        "branch": "main",
+        "stars": 207,
+        "language": "Jupyter Notebook",
+        "description": "USD educational materials",
+        "tree_files_sample": []
+      }
+    ],
+    "media": [
+      {
+        "local_path": "assets/proj_9/real_1.jpg",
+        "alt": "Physics Collision & Replay Mesh",
+        "source_url": "https://raw.githubusercontent.com/newton-physics/newton/main/docs/images/examples/example_replay_viewer.jpg",
+        "source_repo": "newton-physics/newton"
+      },
+      {
+        "local_path": "assets/proj_9/real_2.png",
+        "alt": "OpenUSD Dynamic Payload Architecture",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA-Omniverse/OpenUSD-plugin-samples/main/images/dynamic_payload_architecture.png",
+        "source_repo": "NVIDIA-Omniverse/OpenUSD-plugin-samples"
+      }
+    ],
+    "videos": [],
+    "code_samples": [
+      {
+        "repo": "NVIDIA-Omniverse/usd-exchange-samples",
+        "path": "source/python/all.py",
+        "url": "https://github.com/NVIDIA-Omniverse/usd-exchange-samples/blob/main/source/python/all.py",
+        "snippet": "# SPDX-FileCopyrightText: Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n# SPDX-License-Identifier: MIT\n#\n\nimport os\nimport pathlib\nimport platform\nimport subprocess\nimport sys\n\nimport common.sysUtils\n\n\ndef main():\n    samples = common.sysUtils.getAllSamples()\n    for sample in samples:\n        print(f\"=== Running {sample} === \")\n        cmdline = [sys.executable]\n        samplePath = pathlib.Path(__file__).parent / f\"{sample}.py\"\n        cmdline.append(samplePath.as_posix())\n        if len(sys.argv) > 1:\n            cmdline.extend(sys.argv[1:])\n\n        env = os.environ.copy()\n        if platform.system() == \"Windows\":\n            # On Windows, ensure UTF-8 output for Python scripts\n            env[\"PYTHONIOENCODING\"] = \"utf-8\"\n        completed = subprocess.run(cmdline, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, encoding=\"utf-8\", env=env)\n        if completed.returncode != 0:\n            print(f\"Error running sample {sample}: {completed.stdout}\")\n            return completed.returncode\n        else:"
+      }
+    ]
+  },
+  "10": {
+    "repos": [
+      {
+        "repo": "NVIDIA-Omniverse/kit-app-template",
+        "branch": "main",
+        "stars": 1157,
+        "language": "Python",
+        "description": "Omniverse Kit App Template",
+        "tree_files_sample": [
+          ".github/ISSUE_TEMPLATE/bug_report.yml",
+          ".github/ISSUE_TEMPLATE/feature_request.yml",
+          ".github/ISSUE_TEMPLATE/question.yml",
+          ".vscode/template_builder.py",
+          "templates/apps/kit_base_editor/kit_base_editor.kit",
+          "templates/apps/kit_service/kit_service.kit",
+          "templates/apps/streaming_configs/default_stream.kit",
+          "templates/apps/streaming_configs/nvcf_stream.kit",
+          "templates/apps/usd_composer/omni.usd_composer.kit",
+          "templates/apps/usd_explorer/omni.usd_explorer.kit",
+          "templates/apps/usd_viewer/omni.usd_viewer.kit",
+          "templates/extensions/basic_python_binding/template/python/impl/example_pybind_extension.py",
+          "templates/extensions/basic_python_binding/template/python/tests/test_pybind_example.py",
+          "templates/extensions/usd_composer.setup/template/{{python_module_path}}/__init__.py",
+          "templates/extensions/usd_composer.setup/template/{{python_module_path}}/extension.py"
+        ]
+      },
+      {
+        "repo": "NVIDIA-Omniverse/kit-usd-agents",
+        "branch": "main",
+        "stars": 121,
+        "language": "Python",
+        "description": "The base repository to build OmniverseKit USD agents. ",
+        "tree_files_sample": [
+          "PACKAGE-INFO.yaml",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/__init__.py",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/config.py",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/functions/__init__.py",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/functions/get_extension_details.py",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/functions/get_instructions.py",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/functions/search_code_examples.py",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/functions/search_extensions.py",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/functions/search_settings.py",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/register_get_isaac_sim_extension_details.py",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/register_get_isaac_sim_instructions.py",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/register_search_isaac_sim_code_examples.py",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/register_search_isaac_sim_extensions.py",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/register_search_isaac_sim_settings.py",
+          "source/aiq/isaacsim_fns/src/isaacsim_fns/services/__init__.py"
+        ]
+      },
+      {
+        "repo": "NVIDIA-Omniverse/kit-extension-sample-ui-scene",
+        "branch": "main",
+        "stars": 36,
+        "language": "Python",
+        "description": "Sample Repository to create Kit Extension using the ui.scene API",
+        "tree_files_sample": [
+          "exts/omni.example.ui_scene.light_manipulator/omni/example/ui_scene/light_manipulator/__init__.py",
+          "exts/omni.example.ui_scene.light_manipulator/omni/example/ui_scene/light_manipulator/extension.py",
+          "exts/omni.example.ui_scene.light_manipulator/omni/example/ui_scene/light_manipulator/light_manipulator.py",
+          "exts/omni.example.ui_scene.light_manipulator/omni/example/ui_scene/light_manipulator/light_model.py",
+          "exts/omni.example.ui_scene.light_manipulator/omni/example/ui_scene/light_manipulator/tests/__init__.py",
+          "exts/omni.example.ui_scene.light_manipulator/omni/example/ui_scene/light_manipulator/tests/test_manipulator.py",
+          "exts/omni.example.ui_scene.light_manipulator/omni/example/ui_scene/light_manipulator/viewport_scene.py",
+          "exts/omni.example.ui_scene.object_info/Tutorial/Final Scripts/extension.py",
+          "exts/omni.example.ui_scene.object_info/Tutorial/Final Scripts/object_info_manipulator.py",
+          "exts/omni.example.ui_scene.object_info/Tutorial/Final Scripts/object_info_model.py",
+          "exts/omni.example.ui_scene.object_info/Tutorial/Final Scripts/viewport_scene.py",
+          "exts/omni.example.ui_scene.object_info/omni/example/ui_scene/object_info/__init__.py",
+          "exts/omni.example.ui_scene.object_info/omni/example/ui_scene/object_info/extension.py",
+          "exts/omni.example.ui_scene.object_info/omni/example/ui_scene/object_info/object_info_manipulator.py",
+          "exts/omni.example.ui_scene.object_info/omni/example/ui_scene/object_info/object_info_model.py"
+        ]
+      }
+    ],
+    "media": [
+      {
+        "local_path": "assets/proj_10/real_1.png",
+        "alt": "Omniverse Kit Base Editor",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA-Omniverse/kit-app-template/main/readme-assets/kit_base_editor.png",
+        "source_repo": "NVIDIA-Omniverse/kit-app-template"
+      },
+      {
+        "local_path": "assets/proj_10/real_2.png",
+        "alt": "Object Info",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA-Omniverse/kit-extension-sample-ui-scene/main/exts/omni.example.ui_scene.object_info/data/preview.png",
+        "source_repo": "NVIDIA-Omniverse/kit-extension-sample-ui-scene"
+      },
+      {
+        "local_path": "assets/proj_10/real_3.png",
+        "alt": "Omniverse Kit Service Architecture",
+        "source_url": "https://raw.githubusercontent.com/NVIDIA-Omniverse/kit-app-template/main/readme-assets/kit_service.png",
+        "source_repo": "NVIDIA-Omniverse/kit-app-template"
+      }
+    ],
+    "videos": [],
+    "code_samples": [
+      {
+        "repo": "NVIDIA-Omniverse/kit-app-template",
+        "path": "templates/extensions/basic_python_binding/template/python/impl/example_pybind_extension.py",
+        "url": "https://github.com/NVIDIA-Omniverse/kit-app-template/blob/main/templates/extensions/basic_python_binding/template/python/impl/example_pybind_extension.py",
+        "snippet": "## Copyright (c) 2022, NVIDIA CORPORATION.  All rights reserved.\n##\n## NVIDIA CORPORATION and its licensors retain all intellectual property\n## and proprietary rights in and to this software, related documentation\n## and any modifications thereto.  Any use, reproduction, disclosure or\n## distribution of this software and related documentation without an express\n## license agreement from NVIDIA CORPORATION is strictly prohibited.\n##\nimport omni.ext\nfrom ..{{ library_name }} import *\n\n# Global public interface object.\n_bound_interface = None\n\n# Public API.\ndef get_bound_interface() -> {{ interface_name }}:\n    return _bound_interface\n\n\n# Use the extension entry points to acquire and release the interface.\nclass ExamplePybindExtension(omni.ext.IExt):\n    def __init__(self):\n        super().__init__()\n\n        global _bound_interface\n        _bound_interface = acquire_bound_interface()\n\n    def on_shutdown(self):\n        global _bound_interface\n        release_bound_interface(_bound_interface)\n        _bound_interface = None"
+      },
+      {
+        "repo": "NVIDIA-Omniverse/kit-usd-agents",
+        "path": "source/aiq/isaacsim_fns/src/isaacsim_fns/__init__.py",
+        "url": "https://github.com/NVIDIA-Omniverse/kit-usd-agents/blob/main/source/aiq/isaacsim_fns/src/isaacsim_fns/__init__.py",
+        "snippet": "# SPDX-FileCopyrightText: Copyright (c) 2025-2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.\n# SPDX-License-Identifier: Apache-2.0\n#\n# Licensed under the Apache License, Version 2.0 (the \"License\");\n# you may not use this file except in compliance with the License.\n# You may obtain a copy of the License at\n#\n# http://www.apache.org/licenses/LICENSE-2.0\n#\n# Unless required by applicable law or agreed to in writing, software\n# distributed under the License is distributed on an \"AS IS\" BASIS,\n# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n# See the License for the specific language governing permissions and\n# limitations under the License.\n\n\"\"\"Isaac Sim AIQ functions for NVIDIA Omniverse Isaac Sim development.\"\"\"\n\nimport logging\nimport pathlib\nfrom importlib import metadata\n\n\ndef _get_version():\n    version_file = pathlib.Path(__file__).parent.parent.parent / \"VERSION.md\"\n    try:\n        with open(version_file, \"r\", encoding=\"utf-8\") as f:\n            return f.readline().strip()\n    except Exception:\n        try:\n            return metadata.version(\"isaacsim-fns\")\n        except metadata.PackageNotFoundError:\n            return \"2.2.0\""
+      }
+    ]
+  }
+}

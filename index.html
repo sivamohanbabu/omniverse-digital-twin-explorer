@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NVIDIA Omniverse Digital Twin — Official Outputs &amp; Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="nv-badge" aria-hidden="true">NV</div>
+        <div>
+          <div class="brand-title-row">
+            <h1>NVIDIA Omniverse Digital Twin</h1>
+            <span class="nv-chip">DGX Spark + RTX</span>
+          </div>
+          <p class="subtitle">Official Visual Outputs, Repository Code &amp; Visibility Explorer for Researchers &amp; Innovators</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <div class="hw-toggle" role="group" aria-label="Hardware Filter">
+          <button class="filter-btn active" data-hw="all">All 10</button>
+          <button class="filter-btn" data-hw="spark">DGX Spark</button>
+          <button class="filter-btn" data-hw="rtx">RTX / Hybrid</button>
+          <button class="filter-btn" data-hw="top">Top Visibility (&ge;90)</button>
+        </div>
+        <button id="btn-compare-view" class="accent-btn">Visibility Matrix</button>
+      </div>
+    </header>
+
+    <!-- Main Workspace -->
+    <div class="workspace">
+      <!-- Left Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <span>Digital Twin Catalog</span>
+          <span id="project-count" class="pill">10 shown</span>
+        </div>
+        <div class="search-wrap">
+          <input id="search-input" type="search" placeholder="Search project, repo, physics, USD..." aria-label="Search projects" />
+        </div>
+        <div id="project-list" class="project-list"></div>
+        <div class="sidebar-footer">
+          <span>Tip: Use <strong>&uarr; / &darr;</strong> keys to switch projects</span>
+        </div>
+      </aside>
+
+      <!-- Main Stage -->
+      <main class="main-stage">
+        <!-- Visibility Matrix -->
+        <section id="visibility-panel" class="visibility-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Best Visibility &amp; Readiness Quadrant</h2>
+              <p class="muted">Compare documented visual demo impact vs. build readiness across all 10 official NVIDIA repositories.</p>
+            </div>
+            <button id="btn-close-matrix" class="ghost-btn">Hide Matrix</button>
+          </div>
+          <div class="matrix-grid">
+            <div class="quadrant-wrap">
+              <canvas id="visibility-chart" width="620" height="320"></canvas>
+            </div>
+            <div class="ranking-wrap">
+              <h3>Top Visibility Ranking</h3>
+              <div id="ranking-list" class="ranking-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Authentic Project Output Stage -->
+        <section class="sim-stage">
+          <div class="sim-header">
+            <div class="sim-header-info">
+              <div class="sim-badges" id="sim-badges"></div>
+              <h2 id="sim-title">Select a Project</h2>
+              <p id="sim-desc" class="muted"></p>
+            </div>
+            <div class="sim-controls-top">
+              <button id="btn-copy-clone" class="ctrl-btn" title="Copy git clone command">Copy git clone</button>
+              <a id="btn-youtube-search" class="ctrl-btn" href="#" target="_blank" rel="noopener noreferrer">YouTube Demos &rarr;</a>
+              <a id="btn-open-raw" class="accent-btn" href="#" target="_blank" rel="noopener noreferrer">Open Image Source &rarr;</a>
+            </div>
+          </div>
+
+          <div class="sim-body">
+            <!-- Left: Authentic Visual Output Gallery + Real Code Explorer -->
+            <div class="left-output-col">
+              <div class="canvas-card">
+                <div class="canvas-toolbar">
+                  <span class="live-dot"></span>
+                  <span id="media-caption">AUTHENTIC REPOSITORY VISUAL OUTPUT</span>
+                  <span id="media-counter" class="pill">1 / 1</span>
+                  <span id="media-source-repo" class="telemetry-chip">NVIDIA GitHub</span>
+                  <button id="btn-expand-media" class="mini-btn" title="Expand fullscreen">Expand</button>
+                </div>
+                <div class="media-stage" id="media-stage">
+                  <img id="hero-media" src="" alt="Official project visual output" title="Click to expand fullscreen" />
+                </div>
+                <div id="thumb-strip" class="thumb-strip"></div>
+              </div>
+
+              <!-- Real Repository Code & Files Card -->
+              <div class="card">
+                <div class="code-card-header">
+                  <h3>Verified Repository Code &amp; File Structure</h3>
+                  <div class="code-header-actions">
+                    <span id="code-file-badge" class="pill">code</span>
+                    <button id="btn-copy-code" class="mini-btn">Copy Code</button>
+                  </div>
+                </div>
+                <div id="code-tabs" class="code-tabs"></div>
+                <pre id="code-viewer" class="code-viewer"><code>Loading repository code...</code></pre>
+                <div class="tree-wrap">
+                  <div class="tree-label">Sample Repository Files:</div>
+                  <div id="tree-files" class="tree-files"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Repo Stats, Hardware Fit, Pipeline, Visibility & Links -->
+            <div class="inspector-col">
+              <div class="card">
+                <h3>GitHub Repository Telemetry</h3>
+                <div id="kpi-grid" class="kpi-grid"></div>
+              </div>
+
+              <div class="card">
+                <h3>DGX Spark vs. RTX Execution Notes</h3>
+                <p id="hw-notes" class="muted"></p>
+              </div>
+
+              <div class="card">
+                <h3>Architecture Pipeline (From Docs / Code)</h3>
+                <div id="pipeline-flow" class="pipeline-flow"></div>
+              </div>
+
+              <div class="card">
+                <h3>Visibility &amp; Build Assessment</h3>
+                <div id="visibility-breakdown" class="visibility-breakdown"></div>
+              </div>
+
+              <div class="card">
+                <h3>Official Video &amp; Animated Rollouts</h3>
+                <div id="video-links" class="github-links"></div>
+              </div>
+
+              <div class="card">
+                <h3>GitHub Repositories (Build From Source)</h3>
+                <div id="github-links" class="github-links"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Fullscreen Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Full resolution output viewer">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <div class="lightbox-bar">
+        <span id="lb-caption">Official Output</span>
+        <div class="lb-actions">
+          <button id="lb-prev" class="ctrl-btn">&larr; Prev</button>
+          <button id="lb-next" class="ctrl-btn">Next &rarr;</button>
+          <button id="lb-close" class="accent-btn">Close (Esc)</button>
+        </div>
+      </div>
+      <img id="lb-img" src="" alt="" />
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
