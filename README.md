@@ -20,6 +20,12 @@ python -m http.server 8765 --bind 127.0.0.1
 
 Then open [http://127.0.0.1:8765](http://127.0.0.1:8765) in your browser.
 
+## Documentation & Research Guides (`docs/`)
+
+- **[Omniverse Digital Twin.pdf](docs/Omniverse%20Digital%20Twin.pdf)** — Printable/searchable PDF guide covering DGX Spark vs. RTX compatibility, 10 project ideas for researchers & innovators, and clickable GitHub links.
+- **[Omniverse Digital Twin.docx](docs/Omniverse%20Digital%20Twin.docx)** — Editable Microsoft Word version of the guide.
+- **[nvidia-omniverse-dgx-spark-rtx-projects.md](docs/nvidia-omniverse-dgx-spark-rtx-projects.md)** — Markdown catalog indexed for GitHub search.
+
 ## Included 10 Projects
 
 1. **Humanoid & Dexterous Robot Policy Training** — `isaac-sim/IsaacSim`, `isaac-sim/IsaacLab`, `NVIDIA/Isaac-GR00T`, `newton-physics/newton`
